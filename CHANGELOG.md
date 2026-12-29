@@ -1,5 +1,15 @@
 # Changelog
 
+## 4.0.5 - 2026-12-29
+
+### Changes
+- Microsoft.EntityFrameworkCore updated to version 10.0.16.
+- Microsoft.EntityFrameworkCore.Relational updated to version 10.0.16.
+- Microsoft.EntityFrameworkCore.SqlServer updated to version 10.0.16.
+- Microsoft.EntityFrameworkCore.InMemory updated to version 10.0.16.
+- Microsoft.NET.Test.Sdk updated to version 18.13.0.
+- Removed the pinned transient package System.Security.Cryptography.Pkcs.
+
 ## 4.0.4 - 2026-11-23
 
 ### Changes
